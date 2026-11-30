@@ -1,0 +1,18 @@
+{
+  "training_images": 55000,
+  "validation_images": 5000,
+  "training_seed": 42,
+  "selected_epoch": 7,
+  "parameters": 105866,
+  "full_test_images": 10000,
+  "full_test_correct": 9860,
+  "analysis_images": 1000,
+  "analysis_correct": 984,
+  "ig_steps": 64,
+  "random_deletion_seed": 42,
+  "random_model_seed": 123,
+  "mean_rank_correlation": {
+    "Saliency": 0.03934048826576838,
+    "Integrated Gradients": 0.45418106762226146
+  }
+}
